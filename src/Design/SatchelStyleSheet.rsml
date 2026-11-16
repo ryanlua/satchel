@@ -298,11 +298,14 @@ TextBox.Searchbar {
 
 	CornerRadius! ($SearchCornerRadius);
 
-	>ImageButton {
+	>TextButton #Clear {
 		AnchorPoint = vec2 (1, 0.5);
 		BackgroundTransparency = 1;
-		Image = "rbxasset://textures/ui/InspectMenu/x.png";
+		FontFace = font ("rbxasset://LuaPackages/Packages/_Index/BuilderIcons/BuilderIcons/BuilderIcons.json");
 		Position = udim2 (100%, 50%);
+		Text = "x";
+		TextColor3 = $TextColor;
+		TextSize = 24;
 		Selectable = false;
 		Size = udim2 (100%, 100%);
 

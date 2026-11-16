@@ -1659,7 +1659,7 @@
                     "children": []
                 },
                 {
-                    "name": "> ImageButton",
+                    "name": "> TextButton #Clear",
                     "className": "StyleRule",
                     "attributes": {},
                     "properties": {
@@ -1674,8 +1674,13 @@
                                 "BackgroundTransparency": {
                                     "Float64": 1.0
                                 },
-                                "Image": {
-                                    "String": "rbxasset://textures/ui/InspectMenu/x.png"
+                                "FontFace": {
+                                    "Font": {
+                                        "family": "rbxasset://LuaPackages/Packages/_Index/BuilderIcons/BuilderIcons/BuilderIcons.json",
+                                        "weight": "Regular",
+                                        "style": "Normal",
+                                        "cachedFaceId": null
+                                    }
                                 },
                                 "Position": {
                                     "UDim2": [
@@ -1703,6 +1708,15 @@
                                             0
                                         ]
                                     ]
+                                },
+                                "Text": {
+                                    "String": "x"
+                                },
+                                "TextColor3": {
+                                    "String": "$TextColor"
+                                },
+                                "TextSize": {
+                                    "Float64": 24.0
                                 }
                             }
                         },
@@ -1710,7 +1724,7 @@
                             "Attributes": {}
                         },
                         "Selector": {
-                            "String": "> ImageButton"
+                            "String": "> TextButton #Clear"
                         }
                     },
                     "children": [

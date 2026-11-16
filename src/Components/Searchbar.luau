@@ -26,7 +26,7 @@ const function Searchbar(props: Props)
 			updateText(rbx.Text)
 		end :: any,
 	}, {
-		Clear = e("ImageButton", {
+		Clear = e("TextButton", {
 			Visible = text ~= "",
 			[React.Event.Activated] = function()
 				updateText("")
