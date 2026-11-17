@@ -54,6 +54,18 @@
         "SearchBackgroundTransparency": {
             "Float64": 0.2
         },
+        "SearchClearSize": {
+            "UDim2": [
+                [
+                    1.0,
+                    16
+                ],
+                [
+                    1.0,
+                    16
+                ]
+            ]
+        },
         "SearchCornerRadius": {
             "String": "$SmallCornerRadius"
         },

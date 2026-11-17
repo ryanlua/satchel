@@ -299,7 +299,7 @@ TextBox.Searchbar {
 	CornerRadius! ($SearchCornerRadius);
 
 	>TextButton #Clear {
-		AnchorPoint = vec2 (1, 0.5);
+		AnchorPoint = vec2 (0, 0.5);
 		BackgroundTransparency = 1;
 		FontFace = font ("rbxasset://LuaPackages/Packages/_Index/BuilderIcons/BuilderIcons/BuilderIcons.json");
 		Position = udim2 (100%, 50%);
@@ -307,7 +307,7 @@ TextBox.Searchbar {
 		TextColor3 = $TextColor;
 		TextSize = 24;
 		Selectable = false;
-		Size = udim2 (100%, 100%);
+		Size = $SearchClearSize;
 
 		::UIAspectRatioConstraint {
 			AspectRatio = 1;

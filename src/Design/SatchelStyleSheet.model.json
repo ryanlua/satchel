@@ -1698,16 +1698,7 @@
                                     "Bool": false
                                 },
                                 "Size": {
-                                    "UDim2": [
-                                        [
-                                            1.0,
-                                            0
-                                        ],
-                                        [
-                                            1.0,
-                                            0
-                                        ]
-                                    ]
+                                    "String": "$SearchClearSize"
                                 },
                                 "Text": {
                                     "String": "x"

@@ -24,6 +24,7 @@ $SearchAnchorPoint = vec2 (1, 0);
 $SearchBackgroundColor = #5E5E5E;
 $SearchBackgroundTransparency = 0;
 $SearchPadding = 0px;
+$SearchClearSize = udim2 (1, 0, 1, 0);
 $SearchPlaceholderColor = #FFFFFF;
 $SearchPosition = udim2 (100%, 0px);
 $SearchSize = udim2 (190px, 30px);
