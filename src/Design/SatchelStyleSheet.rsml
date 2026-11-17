@@ -302,7 +302,7 @@ TextBox.Searchbar {
 		AnchorPoint = vec2 (0, 0.5);
 		BackgroundTransparency = 1;
 		FontFace = font ("rbxasset://LuaPackages/Packages/_Index/BuilderIcons/BuilderIcons/BuilderIcons.json");
-		Position = udim2 (100%, 50%);
+		Position = $SearchClearPosition;
 		Text = "x";
 		TextColor3 = $TextColor;
 		TextSize = 24;

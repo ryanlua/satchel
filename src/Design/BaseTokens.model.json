@@ -54,6 +54,18 @@
         "SearchBackgroundTransparency": {
             "Float64": 0.2
         },
+        "SearchClearPosition": {
+            "UDim2": [
+                [
+                    1.0,
+                    8
+                ],
+                [
+                    0.5,
+                    0
+                ]
+            ]
+        },
         "SearchClearSize": {
             "UDim2": [
                 [

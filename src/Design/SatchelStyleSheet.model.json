@@ -1667,7 +1667,7 @@
                             "Attributes": {
                                 "AnchorPoint": {
                                     "Vector2": [
-                                        1.0,
+                                        0.0,
                                         0.5
                                     ]
                                 },
@@ -1683,16 +1683,7 @@
                                     }
                                 },
                                 "Position": {
-                                    "UDim2": [
-                                        [
-                                            1.0,
-                                            0
-                                        ],
-                                        [
-                                            0.5,
-                                            0
-                                        ]
-                                    ]
+                                    "String": "$SearchClearPosition"
                                 },
                                 "Selectable": {
                                     "Bool": false
