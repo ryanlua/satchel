@@ -1,4 +1,4 @@
-const React = require("../../react")
+const React = require("@Packages/react")
 
 const Hotbar = require("./Hotbar")
 const Inventory = require("./Inventory")

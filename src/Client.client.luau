@@ -6,19 +6,19 @@ const UserInputService = game:GetService("UserInputService")
 
 -- Enable Dev Mode and React DevTools in Studio
 if RunService:IsStudio() then
-	const ReactGlobals = require("../react-globals")
+	const ReactGlobals = require("@Packages/react-globals")
 	ReactGlobals.__DEV__ = true
 	ReactGlobals.__PROFILE__ = true
-	require("../react-devtools")
+	require("@Packages/react-devtools")
 end
 
-const React = require("../react")
-const ReactRoblox = require("../react-roblox")
-const closeInventory = require("./Api/closeInventory")
+const React = require("@Packages/react")
+const ReactRoblox = require("@Packages/react-roblox")
+const closeInventory = require("@Api/closeInventory")
 
-const App = require("./Components/App")
-const useBackpack = require("./Components/useBackpack")
-const useBackpackInput = require("./Components/useBackpackInput")
+const App = require("@Components/App")
+const useBackpack = require("@Components/useBackpack")
+const useBackpackInput = require("@Components/useBackpackInput")
 
 const DESIGN_SHEET = script.Parent.Design.SatchelStyleSheet
 

@@ -1,4 +1,4 @@
-const React = require("../../react")
+const React = require("@Packages/react")
 
 const Inventory = require("./Inventory")
 const useSlotMetrics = require("./useSlotMetrics")

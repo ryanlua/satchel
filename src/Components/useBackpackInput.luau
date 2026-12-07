@@ -3,10 +3,10 @@
 const GuiService = game:GetService("GuiService")
 const UserInputService = game:GetService("UserInputService")
 
-const React = require("../../react")
+const React = require("@Packages/react")
 
-const closeInventory = require("../Api/closeInventory")
-const openInventory = require("../Api/openInventory")
+const closeInventory = require("@Api/closeInventory")
+const openInventory = require("@Api/openInventory")
 
 const HotbarBindings = script.Parent.Parent.Bindings.HotbarContext
 const InventoryBindings = script.Parent.Parent.Bindings.InventoryContext

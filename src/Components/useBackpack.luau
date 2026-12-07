@@ -1,6 +1,6 @@
 --!strict
 
-const React = require("../../react")
+const React = require("@Packages/react")
 
 const bindableEvents = script.Parent.Parent.BindableEvents
 const backpackItemAdded = bindableEvents.BackpackItemAdded

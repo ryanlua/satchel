@@ -1,5 +1,5 @@
-const React = require("../../react")
-const ReactRoblox = require("../../react-roblox")
+const React = require("@Packages/react")
+const ReactRoblox = require("@Packages/react-roblox")
 
 const DESIGN_SHEET = script.Parent.Parent.Design.SatchelStyleSheet
 

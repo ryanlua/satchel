@@ -1,6 +1,6 @@
 --!strict
 
-const Icon = require("../topbarplus")
+const Icon = require("@Packages/topbarplus")
 const Satchel = require("./")
 
 const icon = Icon.new()

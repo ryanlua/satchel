@@ -1,6 +1,6 @@
 const UserInputService = game:GetService("UserInputService")
 
-const React = require("../../react")
+const React = require("@Packages/react")
 
 const e = React.createElement
 
